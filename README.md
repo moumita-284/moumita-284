@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there 👋 I Am Moumita Haldar
+A passionate frontend developer form India
 
 # 💫 About Me:
 🔭 I’m currently pursuing B.Tech CSE<br>👯 I’m looking to collaborate on Project Work<br>🌱 I’m currently learning Web Development <br>💬 Ask me about HTML,CSS, C programming<br>⚡ Fun fact I think I am Introvert
